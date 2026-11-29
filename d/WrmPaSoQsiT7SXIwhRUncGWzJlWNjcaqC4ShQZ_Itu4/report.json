@@ -1,0 +1,1089 @@
+{
+"date": "2026-11-29",
+"since": 1795820400.0,
+"until": 1795906800.0,
+"mode": "PAPER",
+"cash": 102.372349,
+"n_orders": 1,
+"n_open": 0,
+"report": {
+"dust": [],
+"kills": {
+"liq under floor ($1.6K)": 6,
+"liq under floor ($6.5K)": 1,
+"DexScreener doesn't know": 182,
+"+7992% in 1h": 1,
+"+50761% in 1h": 1,
+"+4380% in 1h": 1,
+"top 10 hold 65%": 1,
+"top 10 hold 45%": 2,
+"top 10 hold 48%": 1,
+"+4382% in 1h": 1,
+"+809% in 1h": 1,
+"+333% in 1h": 1,
+"liq under floor ($0.0K)": 44,
+"top 10 hold 30%": 1,
+"+224366% in 1h": 1,
+"liq under floor ($1.5K)": 10,
+"top 10 hold 31%": 2,
+"liq under floor ($0.1K)": 2,
+"liq under floor ($4.5K)": 1,
+"liq under floor ($1.4K)": 10,
+"liq under floor ($7.0K)": 2,
+"liq under floor ($1.7K)": 2,
+"liq under floor ($3.0K)": 1,
+"liq under floor ($2.1K)": 1,
+"holders leaving -69% in 10m": 1,
+"liq under floor ($2.5K)": 1,
+"copycat of We Literally Fuck Investors": 1,
+"liq under floor ($1.8K)": 2,
+"liq under floor ($2.8K)": 1,
+"top 10 hold 29%": 2,
+"liq under floor ($7.3K)": 1,
+"top 10 hold 42%": 1,
+"+460% in 1h": 1,
+"+4822% in 1h": 1,
+"liq under floor ($2.7K)": 1,
+"+340586% in 1h": 1,
+"+5832% in 1h": 1,
+"+4321% in 1h": 1,
+"holders leaving -12% in 10m": 1,
+"FOMO: buying off": 1,
+"top 10 hold 64%": 1,
+"liq under floor ($2.6K)": 1,
+"top 10 hold 39%": 2,
+"+58232% in 1h": 1,
+"holders leaving -9% in 10m": 1,
+"top 10 hold 92%": 1,
+"liq under floor ($9.0K)": 1,
+"+345083% in 1h": 1,
+"+590% in 1h": 1,
+"top 10 hold 43%": 1,
+"top 10 hold 33%": 1,
+"liq under floor ($1.3K)": 2,
+"liq under floor ($1.9K)": 1,
+"+79873% in 1h": 1
+},
+"scanner_passes": [
+"3rVr2RBzEXXKf1cVvZ6HBvFg2XmBK4iMgZv9q9q4pump",
+"GGatn9GfrvRgFMFZy9ZSaTsKmpwnzCTogmocLHCjpump",
+"F5UqMMKEBdRuKJseo5phPAxZiHHYnaysEM9TVFhUZdbg",
+"DCM36bKUU98LGfhWNrT8Y3g9SXBVh73Pe8MZS39Wpump",
+"7rUMBAXwQP4XszazSXiRxUiXY7tEaGtD3AZmA4oZpump",
+"GVTnVq7xcKTrx2Fwg5czjxAz9j6jinmuhykkb15ypump",
+"WZVWLfThgm14NN8HRDoyiEeXVvdUDMzGMHUS3VLpump",
+"9TNeUGMQRULGUSxa2MQQ1r7G3g9Xet7q1ux7SLjdznzj",
+"8mZnd4enxeTyd6grH6MgKkRMCb9xfooRNRasZWwjpump",
+"8Y24KBnY9gaNWDaxohxtEU1gxESvfwdYeGFuHJKpump",
+"F1aGWw6nDzqVYig3zpkALMgwX6PpoDRjfjoyShYdpump",
+"CzG2i96mBNQxb8RpayfcuhPAXnaNy5dEtiemJaeKpump",
+"HnYB3JTf5WsK1MFwXpTeLjbQ7dNCCLQqt1jPbAcRpump",
+"ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump",
+"AmtZAoGaLSjAKnAqfBQrMxuHEz3JpJQdZ5nzQD9Dpump"
+],
+"layers": {
+"1 Mint authority": {
+"green": 15,
+"red": 0,
+"not checked": 0
+},
+"2 Freeze authority": {
+"green": 15,
+"red": 0,
+"not checked": 0
+},
+"3 Dev wallet": {
+"green": 13,
+"red": 2,
+"not checked": 0
+},
+"4 Top 10": {
+"green": 12,
+"red": 1,
+"not checked": 2
+},
+"5 Liquidity": {
+"green": 7,
+"red": 5,
+"not checked": 3
+},
+"6 Pool age": {
+"green": 7,
+"red": 0,
+"not checked": 8
+},
+"7 Bundles": {
+"green": 6,
+"red": 1,
+"not checked": 8
+},
+"8 Delegations": {
+"green": 6,
+"red": 0,
+"not checked": 9
+}
+},
+"audits": [
+{
+"mint": "3rVr2RBzEXXKf1cVvZ6HBvFg2XmBK4iMgZv9q9q4pump",
+"layer": 1,
+"value_text": "Revoked",
+"pass": 1
+},
+{
+"mint": "3rVr2RBzEXXKf1cVvZ6HBvFg2XmBK4iMgZv9q9q4pump",
+"layer": 2,
+"value_text": "Revoked",
+"pass": 1
+},
+{
+"mint": "3rVr2RBzEXXKf1cVvZ6HBvFg2XmBK4iMgZv9q9q4pump",
+"layer": 3,
+"value_text": "0.0% \u00b7 sold 0",
+"pass": 1
+},
+{
+"mint": "3rVr2RBzEXXKf1cVvZ6HBvFg2XmBK4iMgZv9q9q4pump",
+"layer": 4,
+"value_text": "20.3%",
+"pass": 1
+},
+{
+"mint": "3rVr2RBzEXXKf1cVvZ6HBvFg2XmBK4iMgZv9q9q4pump",
+"layer": 5,
+"value_text": "100% burned",
+"pass": 1
+},
+{
+"mint": "3rVr2RBzEXXKf1cVvZ6HBvFg2XmBK4iMgZv9q9q4pump",
+"layer": 6,
+"value_text": "11m",
+"pass": 1
+},
+{
+"mint": "3rVr2RBzEXXKf1cVvZ6HBvFg2XmBK4iMgZv9q9q4pump",
+"layer": 7,
+"value_text": "3 bundled",
+"pass": 1
+},
+{
+"mint": "3rVr2RBzEXXKf1cVvZ6HBvFg2XmBK4iMgZv9q9q4pump",
+"layer": 8,
+"value_text": "None",
+"pass": 1
+},
+{
+"mint": "GGatn9GfrvRgFMFZy9ZSaTsKmpwnzCTogmocLHCjpump",
+"layer": 1,
+"value_text": "Revoked",
+"pass": 1
+},
+{
+"mint": "GGatn9GfrvRgFMFZy9ZSaTsKmpwnzCTogmocLHCjpump",
+"layer": 2,
+"value_text": "Revoked",
+"pass": 1
+},
+{
+"mint": "GGatn9GfrvRgFMFZy9ZSaTsKmpwnzCTogmocLHCjpump",
+"layer": 3,
+"value_text": "0.0% \u00b7 sold 0",
+"pass": 1
+},
+{
+"mint": "GGatn9GfrvRgFMFZy9ZSaTsKmpwnzCTogmocLHCjpump",
+"layer": 4,
+"value_text": "11.6%",
+"pass": 1
+},
+{
+"mint": "GGatn9GfrvRgFMFZy9ZSaTsKmpwnzCTogmocLHCjpump",
+"layer": 5,
+"value_text": "100% burned",
+"pass": 1
+},
+{
+"mint": "GGatn9GfrvRgFMFZy9ZSaTsKmpwnzCTogmocLHCjpump",
+"layer": 6,
+"value_text": "12m",
+"pass": 1
+},
+{
+"mint": "GGatn9GfrvRgFMFZy9ZSaTsKmpwnzCTogmocLHCjpump",
+"layer": 7,
+"value_text": "6 bundled wallets",
+"pass": 0
+},
+{
+"mint": "GGatn9GfrvRgFMFZy9ZSaTsKmpwnzCTogmocLHCjpump",
+"layer": 8,
+"value_text": "not checked",
+"pass": null
+},
+{
+"mint": "F5UqMMKEBdRuKJseo5phPAxZiHHYnaysEM9TVFhUZdbg",
+"layer": 1,
+"value_text": "Revoked",
+"pass": 1
+},
+{
+"mint": "F5UqMMKEBdRuKJseo5phPAxZiHHYnaysEM9TVFhUZdbg",
+"layer": 2,
+"value_text": "Revoked",
+"pass": 1
+},
+{
+"mint": "F5UqMMKEBdRuKJseo5phPAxZiHHYnaysEM9TVFhUZdbg",
+"layer": 3,
+"value_text": "0.0% \u00b7 sold 0",
+"pass": 1
+},
+{
+"mint": "F5UqMMKEBdRuKJseo5phPAxZiHHYnaysEM9TVFhUZdbg",
+"layer": 4,
+"value_text": "3.3%",
+"pass": 1
+},
+{
+"mint": "F5UqMMKEBdRuKJseo5phPAxZiHHYnaysEM9TVFhUZdbg",
+"layer": 5,
+"value_text": "liquidity down 71%",
+"pass": 0
+},
+{
+"mint": "F5UqMMKEBdRuKJseo5phPAxZiHHYnaysEM9TVFhUZdbg",
+"layer": 6,
+"value_text": "not checked",
+"pass": null
+},
+{
+"mint": "F5UqMMKEBdRuKJseo5phPAxZiHHYnaysEM9TVFhUZdbg",
+"layer": 7,
+"value_text": "not checked",
+"pass": null
+},
+{
+"mint": "F5UqMMKEBdRuKJseo5phPAxZiHHYnaysEM9TVFhUZdbg",
+"layer": 8,
+"value_text": "not checked",
+"pass": null
+},
+{
+"mint": "DCM36bKUU98LGfhWNrT8Y3g9SXBVh73Pe8MZS39Wpump",
+"layer": 1,
+"value_text": "Revoked",
+"pass": 1
+},
+{
+"mint": "DCM36bKUU98LGfhWNrT8Y3g9SXBVh73Pe8MZS39Wpump",
+"layer": 2,
+"value_text": "Revoked",
+"pass": 1
+},
+{
+"mint": "DCM36bKUU98LGfhWNrT8Y3g9SXBVh73Pe8MZS39Wpump",
+"layer": 3,
+"value_text": "0.0% \u00b7 sold 0",
+"pass": 1
+},
+{
+"mint": "DCM36bKUU98LGfhWNrT8Y3g9SXBVh73Pe8MZS39Wpump",
+"layer": 4,
+"value_text": "16.1%",
+"pass": 1
+},
+{
+"mint": "DCM36bKUU98LGfhWNrT8Y3g9SXBVh73Pe8MZS39Wpump",
+"layer": 5,
+"value_text": "100% burned",
+"pass": 1
+},
+{
+"mint": "DCM36bKUU98LGfhWNrT8Y3g9SXBVh73Pe8MZS39Wpump",
+"layer": 6,
+"value_text": "16m",
+"pass": 1
+},
+{
+"mint": "DCM36bKUU98LGfhWNrT8Y3g9SXBVh73Pe8MZS39Wpump",
+"layer": 7,
+"value_text": "3 bundled",
+"pass": 1
+},
+{
+"mint": "DCM36bKUU98LGfhWNrT8Y3g9SXBVh73Pe8MZS39Wpump",
+"layer": 8,
+"value_text": "None",
+"pass": 1
+},
+{
+"mint": "GVTnVq7xcKTrx2Fwg5czjxAz9j6jinmuhykkb15ypump",
+"layer": 1,
+"value_text": "Revoked",
+"pass": 1
+},
+{
+"mint": "GVTnVq7xcKTrx2Fwg5czjxAz9j6jinmuhykkb15ypump",
+"layer": 2,
+"value_text": "Revoked",
+"pass": 1
+},
+{
+"mint": "GVTnVq7xcKTrx2Fwg5czjxAz9j6jinmuhykkb15ypump",
+"layer": 3,
+"value_text": "0.0% \u00b7 sold 0",
+"pass": 1
+},
+{
+"mint": "GVTnVq7xcKTrx2Fwg5czjxAz9j6jinmuhykkb15ypump",
+"layer": 4,
+"value_text": "0.5%",
+"pass": 1
+},
+{
+"mint": "GVTnVq7xcKTrx2Fwg5czjxAz9j6jinmuhykkb15ypump",
+"layer": 5,
+"value_text": "100% burned",
+"pass": 1
+},
+{
+"mint": "GVTnVq7xcKTrx2Fwg5czjxAz9j6jinmuhykkb15ypump",
+"layer": 6,
+"value_text": "15m",
+"pass": 1
+},
+{
+"mint": "GVTnVq7xcKTrx2Fwg5czjxAz9j6jinmuhykkb15ypump",
+"layer": 7,
+"value_text": "0 bundled",
+"pass": 1
+},
+{
+"mint": "GVTnVq7xcKTrx2Fwg5czjxAz9j6jinmuhykkb15ypump",
+"layer": 8,
+"value_text": "None",
+"pass": 1
+},
+{
+"mint": "7rUMBAXwQP4XszazSXiRxUiXY7tEaGtD3AZmA4oZpump",
+"layer": 1,
+"value_text": "Revoked",
+"pass": 1
+},
+{
+"mint": "7rUMBAXwQP4XszazSXiRxUiXY7tEaGtD3AZmA4oZpump",
+"layer": 2,
+"value_text": "Revoked",
+"pass": 1
+},
+{
+"mint": "7rUMBAXwQP4XszazSXiRxUiXY7tEaGtD3AZmA4oZpump",
+"layer": 3,
+"value_text": "0.0% \u00b7 sold 0",
+"pass": 1
+},
+{
+"mint": "7rUMBAXwQP4XszazSXiRxUiXY7tEaGtD3AZmA4oZpump",
+"layer": 4,
+"value_text": "0.5%",
+"pass": 1
+},
+{
+"mint": "7rUMBAXwQP4XszazSXiRxUiXY7tEaGtD3AZmA4oZpump",
+"layer": 5,
+"value_text": "100% burned",
+"pass": 1
+},
+{
+"mint": "7rUMBAXwQP4XszazSXiRxUiXY7tEaGtD3AZmA4oZpump",
+"layer": 6,
+"value_text": "19m",
+"pass": 1
+},
+{
+"mint": "7rUMBAXwQP4XszazSXiRxUiXY7tEaGtD3AZmA4oZpump",
+"layer": 7,
+"value_text": "3 bundled",
+"pass": 1
+},
+{
+"mint": "7rUMBAXwQP4XszazSXiRxUiXY7tEaGtD3AZmA4oZpump",
+"layer": 8,
+"value_text": "None",
+"pass": 1
+},
+{
+"mint": "WZVWLfThgm14NN8HRDoyiEeXVvdUDMzGMHUS3VLpump",
+"layer": 1,
+"value_text": "Revoked",
+"pass": 1
+},
+{
+"mint": "WZVWLfThgm14NN8HRDoyiEeXVvdUDMzGMHUS3VLpump",
+"layer": 2,
+"value_text": "Revoked",
+"pass": 1
+},
+{
+"mint": "WZVWLfThgm14NN8HRDoyiEeXVvdUDMzGMHUS3VLpump",
+"layer": 3,
+"value_text": "0.0% \u00b7 sold 0",
+"pass": 1
+},
+{
+"mint": "WZVWLfThgm14NN8HRDoyiEeXVvdUDMzGMHUS3VLpump",
+"layer": 4,
+"value_text": "12.9%",
+"pass": 1
+},
+{
+"mint": "WZVWLfThgm14NN8HRDoyiEeXVvdUDMzGMHUS3VLpump",
+"layer": 5,
+"value_text": "100% burned",
+"pass": 1
+},
+{
+"mint": "WZVWLfThgm14NN8HRDoyiEeXVvdUDMzGMHUS3VLpump",
+"layer": 6,
+"value_text": "43m",
+"pass": 1
+},
+{
+"mint": "WZVWLfThgm14NN8HRDoyiEeXVvdUDMzGMHUS3VLpump",
+"layer": 7,
+"value_text": "0 bundled",
+"pass": 1
+},
+{
+"mint": "WZVWLfThgm14NN8HRDoyiEeXVvdUDMzGMHUS3VLpump",
+"layer": 8,
+"value_text": "None",
+"pass": 1
+},
+{
+"mint": "9TNeUGMQRULGUSxa2MQQ1r7G3g9Xet7q1ux7SLjdznzj",
+"layer": 1,
+"value_text": "Revoked",
+"pass": 1
+},
+{
+"mint": "9TNeUGMQRULGUSxa2MQQ1r7G3g9Xet7q1ux7SLjdznzj",
+"layer": 2,
+"value_text": "Revoked",
+"pass": 1
+},
+{
+"mint": "9TNeUGMQRULGUSxa2MQQ1r7G3g9Xet7q1ux7SLjdznzj",
+"layer": 3,
+"value_text": "dev sold",
+"pass": 0
+},
+{
+"mint": "9TNeUGMQRULGUSxa2MQQ1r7G3g9Xet7q1ux7SLjdznzj",
+"layer": 4,
+"value_text": "not checked",
+"pass": null
+},
+{
+"mint": "9TNeUGMQRULGUSxa2MQQ1r7G3g9Xet7q1ux7SLjdznzj",
+"layer": 5,
+"value_text": "not checked",
+"pass": null
+},
+{
+"mint": "9TNeUGMQRULGUSxa2MQQ1r7G3g9Xet7q1ux7SLjdznzj",
+"layer": 6,
+"value_text": "not checked",
+"pass": null
+},
+{
+"mint": "9TNeUGMQRULGUSxa2MQQ1r7G3g9Xet7q1ux7SLjdznzj",
+"layer": 7,
+"value_text": "not checked",
+"pass": null
+},
+{
+"mint": "9TNeUGMQRULGUSxa2MQQ1r7G3g9Xet7q1ux7SLjdznzj",
+"layer": 8,
+"value_text": "not checked",
+"pass": null
+},
+{
+"mint": "8mZnd4enxeTyd6grH6MgKkRMCb9xfooRNRasZWwjpump",
+"layer": 1,
+"value_text": "Revoked",
+"pass": 1
+},
+{
+"mint": "8mZnd4enxeTyd6grH6MgKkRMCb9xfooRNRasZWwjpump",
+"layer": 2,
+"value_text": "Revoked",
+"pass": 1
+},
+{
+"mint": "8mZnd4enxeTyd6grH6MgKkRMCb9xfooRNRasZWwjpump",
+"layer": 3,
+"value_text": "no data: creator_supply_pct (ConnectTimeout)",
+"pass": 0
+},
+{
+"mint": "8mZnd4enxeTyd6grH6MgKkRMCb9xfooRNRasZWwjpump",
+"layer": 4,
+"value_text": "not checked",
+"pass": null
+},
+{
+"mint": "8mZnd4enxeTyd6grH6MgKkRMCb9xfooRNRasZWwjpump",
+"layer": 5,
+"value_text": "not checked",
+"pass": null
+},
+{
+"mint": "8mZnd4enxeTyd6grH6MgKkRMCb9xfooRNRasZWwjpump",
+"layer": 6,
+"value_text": "not checked",
+"pass": null
+},
+{
+"mint": "8mZnd4enxeTyd6grH6MgKkRMCb9xfooRNRasZWwjpump",
+"layer": 7,
+"value_text": "not checked",
+"pass": null
+},
+{
+"mint": "8mZnd4enxeTyd6grH6MgKkRMCb9xfooRNRasZWwjpump",
+"layer": 8,
+"value_text": "not checked",
+"pass": null
+},
+{
+"mint": "8Y24KBnY9gaNWDaxohxtEU1gxESvfwdYeGFuHJKpump",
+"layer": 1,
+"value_text": "Revoked",
+"pass": 1
+},
+{
+"mint": "8Y24KBnY9gaNWDaxohxtEU1gxESvfwdYeGFuHJKpump",
+"layer": 2,
+"value_text": "Revoked",
+"pass": 1
+},
+{
+"mint": "8Y24KBnY9gaNWDaxohxtEU1gxESvfwdYeGFuHJKpump",
+"layer": 3,
+"value_text": "0.0% \u00b7 sold 0",
+"pass": 1
+},
+{
+"mint": "8Y24KBnY9gaNWDaxohxtEU1gxESvfwdYeGFuHJKpump",
+"layer": 4,
+"value_text": "no data: top10_pct (ConnectError)",
+"pass": 0
+},
+{
+"mint": "8Y24KBnY9gaNWDaxohxtEU1gxESvfwdYeGFuHJKpump",
+"layer": 5,
+"value_text": "not checked",
+"pass": null
+},
+{
+"mint": "8Y24KBnY9gaNWDaxohxtEU1gxESvfwdYeGFuHJKpump",
+"layer": 6,
+"value_text": "not checked",
+"pass": null
+},
+{
+"mint": "8Y24KBnY9gaNWDaxohxtEU1gxESvfwdYeGFuHJKpump",
+"layer": 7,
+"value_text": "not checked",
+"pass": null
+},
+{
+"mint": "8Y24KBnY9gaNWDaxohxtEU1gxESvfwdYeGFuHJKpump",
+"layer": 8,
+"value_text": "not checked",
+"pass": null
+},
+{
+"mint": "CzG2i96mBNQxb8RpayfcuhPAXnaNy5dEtiemJaeKpump",
+"layer": 1,
+"value_text": "Revoked",
+"pass": 1
+},
+{
+"mint": "CzG2i96mBNQxb8RpayfcuhPAXnaNy5dEtiemJaeKpump",
+"layer": 2,
+"value_text": "Revoked",
+"pass": 1
+},
+{
+"mint": "CzG2i96mBNQxb8RpayfcuhPAXnaNy5dEtiemJaeKpump",
+"layer": 3,
+"value_text": "0.0% \u00b7 sold 0",
+"pass": 1
+},
+{
+"mint": "CzG2i96mBNQxb8RpayfcuhPAXnaNy5dEtiemJaeKpump",
+"layer": 4,
+"value_text": "23.8%",
+"pass": 1
+},
+{
+"mint": "CzG2i96mBNQxb8RpayfcuhPAXnaNy5dEtiemJaeKpump",
+"layer": 5,
+"value_text": "liquidity down 50%",
+"pass": 0
+},
+{
+"mint": "CzG2i96mBNQxb8RpayfcuhPAXnaNy5dEtiemJaeKpump",
+"layer": 6,
+"value_text": "not checked",
+"pass": null
+},
+{
+"mint": "CzG2i96mBNQxb8RpayfcuhPAXnaNy5dEtiemJaeKpump",
+"layer": 7,
+"value_text": "not checked",
+"pass": null
+},
+{
+"mint": "CzG2i96mBNQxb8RpayfcuhPAXnaNy5dEtiemJaeKpump",
+"layer": 8,
+"value_text": "not checked",
+"pass": null
+},
+{
+"mint": "F1aGWw6nDzqVYig3zpkALMgwX6PpoDRjfjoyShYdpump",
+"layer": 1,
+"value_text": "Revoked",
+"pass": 1
+},
+{
+"mint": "F1aGWw6nDzqVYig3zpkALMgwX6PpoDRjfjoyShYdpump",
+"layer": 2,
+"value_text": "Revoked",
+"pass": 1
+},
+{
+"mint": "F1aGWw6nDzqVYig3zpkALMgwX6PpoDRjfjoyShYdpump",
+"layer": 3,
+"value_text": "0.0% \u00b7 sold 0",
+"pass": 1
+},
+{
+"mint": "F1aGWw6nDzqVYig3zpkALMgwX6PpoDRjfjoyShYdpump",
+"layer": 4,
+"value_text": "20.0%",
+"pass": 1
+},
+{
+"mint": "F1aGWw6nDzqVYig3zpkALMgwX6PpoDRjfjoyShYdpump",
+"layer": 5,
+"value_text": "liquidity unlocked",
+"pass": 0
+},
+{
+"mint": "F1aGWw6nDzqVYig3zpkALMgwX6PpoDRjfjoyShYdpump",
+"layer": 6,
+"value_text": "not checked",
+"pass": null
+},
+{
+"mint": "F1aGWw6nDzqVYig3zpkALMgwX6PpoDRjfjoyShYdpump",
+"layer": 7,
+"value_text": "not checked",
+"pass": null
+},
+{
+"mint": "F1aGWw6nDzqVYig3zpkALMgwX6PpoDRjfjoyShYdpump",
+"layer": 8,
+"value_text": "not checked",
+"pass": null
+},
+{
+"mint": "HnYB3JTf5WsK1MFwXpTeLjbQ7dNCCLQqt1jPbAcRpump",
+"layer": 1,
+"value_text": "Revoked",
+"pass": 1
+},
+{
+"mint": "HnYB3JTf5WsK1MFwXpTeLjbQ7dNCCLQqt1jPbAcRpump",
+"layer": 2,
+"value_text": "Revoked",
+"pass": 1
+},
+{
+"mint": "HnYB3JTf5WsK1MFwXpTeLjbQ7dNCCLQqt1jPbAcRpump",
+"layer": 3,
+"value_text": "0.0% \u00b7 sold 0",
+"pass": 1
+},
+{
+"mint": "HnYB3JTf5WsK1MFwXpTeLjbQ7dNCCLQqt1jPbAcRpump",
+"layer": 4,
+"value_text": "0.5%",
+"pass": 1
+},
+{
+"mint": "HnYB3JTf5WsK1MFwXpTeLjbQ7dNCCLQqt1jPbAcRpump",
+"layer": 5,
+"value_text": "liquidity down 99%",
+"pass": 0
+},
+{
+"mint": "HnYB3JTf5WsK1MFwXpTeLjbQ7dNCCLQqt1jPbAcRpump",
+"layer": 6,
+"value_text": "not checked",
+"pass": null
+},
+{
+"mint": "HnYB3JTf5WsK1MFwXpTeLjbQ7dNCCLQqt1jPbAcRpump",
+"layer": 7,
+"value_text": "not checked",
+"pass": null
+},
+{
+"mint": "HnYB3JTf5WsK1MFwXpTeLjbQ7dNCCLQqt1jPbAcRpump",
+"layer": 8,
+"value_text": "not checked",
+"pass": null
+},
+{
+"mint": "ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump",
+"layer": 1,
+"value_text": "Revoked",
+"pass": 1
+},
+{
+"mint": "ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump",
+"layer": 2,
+"value_text": "Revoked",
+"pass": 1
+},
+{
+"mint": "ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump",
+"layer": 3,
+"value_text": "0.0% \u00b7 sold 0",
+"pass": 1
+},
+{
+"mint": "ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump",
+"layer": 4,
+"value_text": "17.9%",
+"pass": 1
+},
+{
+"mint": "ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump",
+"layer": 5,
+"value_text": "100% burned",
+"pass": 1
+},
+{
+"mint": "ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump",
+"layer": 6,
+"value_text": "47m",
+"pass": 1
+},
+{
+"mint": "ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump",
+"layer": 7,
+"value_text": "0 bundled",
+"pass": 1
+},
+{
+"mint": "ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump",
+"layer": 8,
+"value_text": "None",
+"pass": 1
+},
+{
+"mint": "AmtZAoGaLSjAKnAqfBQrMxuHEz3JpJQdZ5nzQD9Dpump",
+"layer": 1,
+"value_text": "Revoked",
+"pass": 1
+},
+{
+"mint": "AmtZAoGaLSjAKnAqfBQrMxuHEz3JpJQdZ5nzQD9Dpump",
+"layer": 2,
+"value_text": "Revoked",
+"pass": 1
+},
+{
+"mint": "AmtZAoGaLSjAKnAqfBQrMxuHEz3JpJQdZ5nzQD9Dpump",
+"layer": 3,
+"value_text": "0.0% \u00b7 sold 0",
+"pass": 1
+},
+{
+"mint": "AmtZAoGaLSjAKnAqfBQrMxuHEz3JpJQdZ5nzQD9Dpump",
+"layer": 4,
+"value_text": "10.3%",
+"pass": 1
+},
+{
+"mint": "AmtZAoGaLSjAKnAqfBQrMxuHEz3JpJQdZ5nzQD9Dpump",
+"layer": 5,
+"value_text": "liquidity down 52%",
+"pass": 0
+},
+{
+"mint": "AmtZAoGaLSjAKnAqfBQrMxuHEz3JpJQdZ5nzQD9Dpump",
+"layer": 6,
+"value_text": "not checked",
+"pass": null
+},
+{
+"mint": "AmtZAoGaLSjAKnAqfBQrMxuHEz3JpJQdZ5nzQD9Dpump",
+"layer": 7,
+"value_text": "not checked",
+"pass": null
+},
+{
+"mint": "AmtZAoGaLSjAKnAqfBQrMxuHEz3JpJQdZ5nzQD9Dpump",
+"layer": 8,
+"value_text": "not checked",
+"pass": null
+}
+],
+"scores": [
+{
+"mint": "3rVr2RBzEXXKf1cVvZ6HBvFg2XmBK4iMgZv9q9q4pump",
+"score": 74,
+"pass": 1,
+"reason": null
+},
+{
+"mint": "GGatn9GfrvRgFMFZy9ZSaTsKmpwnzCTogmocLHCjpump",
+"score": 70,
+"pass": 0,
+"reason": "dev_sold_pregrad"
+},
+{
+"mint": "F5UqMMKEBdRuKJseo5phPAxZiHHYnaysEM9TVFhUZdbg",
+"score": 75,
+"pass": 0,
+"reason": "layer 5 Liquidity: liquidity down 71%"
+},
+{
+"mint": "DCM36bKUU98LGfhWNrT8Y3g9SXBVh73Pe8MZS39Wpump",
+"score": 70,
+"pass": 0,
+"reason": "liq $2.6K (GeckoTerminal)"
+},
+{
+"mint": "GVTnVq7xcKTrx2Fwg5czjxAz9j6jinmuhykkb15ypump",
+"score": 60,
+"pass": 0,
+"reason": "60"
+},
+{
+"mint": "7rUMBAXwQP4XszazSXiRxUiXY7tEaGtD3AZmA4oZpump",
+"score": 74,
+"pass": 0,
+"reason": "liq $6.6K (GeckoTerminal)"
+},
+{
+"mint": "WZVWLfThgm14NN8HRDoyiEeXVvdUDMzGMHUS3VLpump",
+"score": 69,
+"pass": 1,
+"reason": null
+},
+{
+"mint": "9TNeUGMQRULGUSxa2MQQ1r7G3g9Xet7q1ux7SLjdznzj",
+"score": 50,
+"pass": 0,
+"reason": "layer 3 Dev wallet: dev sold"
+},
+{
+"mint": "8mZnd4enxeTyd6grH6MgKkRMCb9xfooRNRasZWwjpump",
+"score": 59,
+"pass": 0,
+"reason": "layer 3 Dev wallet: no data: creator_supply_pct (ConnectTimeout)"
+},
+{
+"mint": "8Y24KBnY9gaNWDaxohxtEU1gxESvfwdYeGFuHJKpump",
+"score": 81,
+"pass": 0,
+"reason": "dev_sold_pregrad"
+},
+{
+"mint": "CzG2i96mBNQxb8RpayfcuhPAXnaNy5dEtiemJaeKpump",
+"score": 81,
+"pass": 0,
+"reason": "layer 5 Liquidity: liquidity down 50%"
+},
+{
+"mint": "F1aGWw6nDzqVYig3zpkALMgwX6PpoDRjfjoyShYdpump",
+"score": 89,
+"pass": 0,
+"reason": "layer 5 Liquidity: liquidity unlocked"
+},
+{
+"mint": "HnYB3JTf5WsK1MFwXpTeLjbQ7dNCCLQqt1jPbAcRpump",
+"score": 56,
+"pass": 0,
+"reason": "layer 5 Liquidity: liquidity down 99%"
+},
+{
+"mint": "ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump",
+"score": 72,
+"pass": 1,
+"reason": null
+},
+{
+"mint": "AmtZAoGaLSjAKnAqfBQrMxuHEz3JpJQdZ5nzQD9Dpump",
+"score": 71,
+"pass": 0,
+"reason": "dev_sold_pregrad"
+}
+],
+"other_skips": [
+{
+"bot": "brain",
+"mint": "3rVr2RBzEXXKf1cVvZ6HBvFg2XmBK4iMgZv9q9q4pump",
+"reason": "lesson: bundled-ge-3"
+},
+{
+"bot": "analyst",
+"mint": "GGatn9GfrvRgFMFZy9ZSaTsKmpwnzCTogmocLHCjpump",
+"reason": "dev_sold_pregrad"
+},
+{
+"bot": "analyst",
+"mint": "F5UqMMKEBdRuKJseo5phPAxZiHHYnaysEM9TVFhUZdbg",
+"reason": "layer 5 Liquidity: liquidity down 71%"
+},
+{
+"bot": "analyst",
+"mint": "DCM36bKUU98LGfhWNrT8Y3g9SXBVh73Pe8MZS39Wpump",
+"reason": "liq $2.6K (GeckoTerminal)"
+},
+{
+"bot": "analyst",
+"mint": "GVTnVq7xcKTrx2Fwg5czjxAz9j6jinmuhykkb15ypump",
+"reason": "60"
+},
+{
+"bot": "analyst",
+"mint": "7rUMBAXwQP4XszazSXiRxUiXY7tEaGtD3AZmA4oZpump",
+"reason": "liq $6.6K (GeckoTerminal)"
+},
+{
+"bot": "executor",
+"mint": "WZVWLfThgm14NN8HRDoyiEeXVvdUDMzGMHUS3VLpump",
+"reason": "ran before the click"
+},
+{
+"bot": "analyst",
+"mint": "9TNeUGMQRULGUSxa2MQQ1r7G3g9Xet7q1ux7SLjdznzj",
+"reason": "layer 3 Dev wallet: dev sold"
+},
+{
+"bot": "analyst",
+"mint": "8mZnd4enxeTyd6grH6MgKkRMCb9xfooRNRasZWwjpump",
+"reason": "layer 3 Dev wallet: no data: creator_supply_pct (ConnectTimeout)"
+},
+{
+"bot": "analyst",
+"mint": "8Y24KBnY9gaNWDaxohxtEU1gxESvfwdYeGFuHJKpump",
+"reason": "dev_sold_pregrad"
+},
+{
+"bot": "analyst",
+"mint": "CzG2i96mBNQxb8RpayfcuhPAXnaNy5dEtiemJaeKpump",
+"reason": "layer 5 Liquidity: liquidity down 50%"
+},
+{
+"bot": "analyst",
+"mint": "F1aGWw6nDzqVYig3zpkALMgwX6PpoDRjfjoyShYdpump",
+"reason": "layer 5 Liquidity: liquidity unlocked"
+},
+{
+"bot": "analyst",
+"mint": "HnYB3JTf5WsK1MFwXpTeLjbQ7dNCCLQqt1jPbAcRpump",
+"reason": "layer 5 Liquidity: liquidity down 99%"
+},
+{
+"bot": "analyst",
+"mint": "AmtZAoGaLSjAKnAqfBQrMxuHEz3JpJQdZ5nzQD9Dpump",
+"reason": "dev_sold_pregrad"
+}
+],
+"orders": [
+{
+"id": 8,
+"side": "buy",
+"mint": "ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump",
+"usd": 6.14,
+"pct": 5.9977133083075,
+"bot": "executor",
+"reason": "buy",
+"status": "clicking",
+"fill_usd": null,
+"quote_text": null,
+"fee_text": null,
+"error": null
+}
+],
+"positions": []
+},
+"shadow": {
+"A": {
+"trades": 9,
+"wins": 2,
+"win_rate": 22.2,
+"usd_in": 54.0,
+"net_usd": -21.34,
+"net_pct": -39.53
+},
+"B": {
+"trades": 8,
+"wins": 1,
+"win_rate": 12.5,
+"usd_in": 48.0,
+"net_usd": -34.29,
+"net_pct": -71.45
+}
+},
+"collect": {
+"graduates": 213,
+"with_holders": 148,
+"with_bundle": 51,
+"marks": 1661,
+"marks_60": 269
+},
+"copy": {
+"trades": 0,
+"wins": 0,
+"losses": 0,
+"signals": 0,
+"win_rate": null,
+"usd_in": 0,
+"net_usd": 0,
+"net_pct": null
+},
+"skipshadow": {
+"window": {
+"trades": 0,
+"wins": 0,
+"win_rate": null,
+"usd_in": 0,
+"net_usd": 0,
+"no_data": 0,
+"diff_usd": 0,
+"rules": {}
+},
+"all": {
+"trades": 0,
+"wins": 0,
+"win_rate": null,
+"usd_in": 0,
+"net_usd": 0,
+"no_data": 0,
+"diff_usd": 0,
+"rules": {}
+},
+"pending": 1
+},
+"text": "2026-11-29 \u00b7 PAPER \u00b7 cash $102.37 \u00b7 1 orders \u00b7 0 open\nshadow (log-only): A 9 trades win 22% in $54.00 net $-21.34 | B 8 trades win 12% in $48.00 net $-34.29\ncollect (log-only): 213 graduates logged \u00b7 holders 148 \u00b7 bundle/snipers 51 \u00b7 +60m outcomes 269\ncopy (shadow): 0\uac70\ub798 \uc2b90\u00b7\ud3280, $0.00 \ud22c\uc785 \u2192 $+0.00 \uc190\uc775\n\uaddc\uce59\ub044\uba74: 0\uac70\ub798, $0.00 \ud22c\uc785 \u2192 +$0.00 \uc190\uc775 (\uaddc\uce59\ucf2c \ub300\ube44 +$0.00)\n  (\uc815\uc0b0 \ub300\uae30 1\uac74)"
+}
